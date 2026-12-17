@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akshpro01-droid.github.io/Sentinel-Site/sitemap.xml
